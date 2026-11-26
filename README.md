@@ -29,9 +29,9 @@ Please cite our paper if you find the work useful:
   journal={IEEE Transactions on Pattern Analysis and Machine Intelligence}, 
   title={Game Theory Inspired Cross-View Interaction Alignment for Partially View-Aligned Clustering}, 
   year={2026},
-  volume={},
-  number={},
-  pages={1-15},
+  volume={48},
+  number={12},
+  pages={16462-16476},
   doi={10.1109/TPAMI.2026.3702325}
 }
 ```
